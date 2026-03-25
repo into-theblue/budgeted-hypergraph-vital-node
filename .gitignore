@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/
+.DS_Store
+
+out/
+*.aux
+*.log
+*.out
+*.synctex*
+
+data/*.pickle
+data/*.pkl
+data/*.npz
+
